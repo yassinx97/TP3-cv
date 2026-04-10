@@ -1,0 +1,20 @@
+body{
+    font-family: Arial;
+    background-color: black;
+}
+
+.pf{
+    height: 150px;
+    width: 150px;
+    margin-left: 50%;
+}
+
+#mon{
+    color: rgb(206, 176, 5);
+}
+
+.cont{
+    margin: auto;
+    color: white;
+    padding: 20px;
+}
